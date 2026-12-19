@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FrankenCell</title>
+<meta name="claude:search" content="A one-page holding site for FrankenCell, a project to build a cell from scratch. A large cartoon of a stitched-together, growing blob in a mad-scientist lab sits above the name, a short line saying the first story is coming soon, and links to the author's website and Substack. Dark lab background with amber lettering, like a comic splash page.">
+<meta name="description" content="FrankenCell: building a cell from scratch. The first story is coming soon.">
+<meta property="og:title" content="FrankenCell">
+<meta property="og:description" content="Building a cell from scratch. The first story is coming soon.">
+<meta property="og:image" content="https://frankencell.com/social-card.png">
+<meta property="og:url" content="https://frankencell.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1b1e1b;--bench:#3a2c24;--ink:#f3ece0;--muted:#b9b2a6;--amber:#e3a24b}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;display:flex;flex-direction:column}
+main{flex:1;width:100%;max-width:1240px;margin:0 auto;padding:clamp(16px,3vw,40px) clamp(16px,3vw,32px) 0}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:14px}
+.words{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px 48px;align-items:end;padding:clamp(24px,4vw,48px) 4px}
+h1{margin:0;font-weight:700;font-size:clamp(44px,8vw,96px);line-height:1;letter-spacing:-.01em;color:var(--amber)}
+.lede{margin:.35em 0 0;font-size:clamp(20px,2.6vw,28px);font-weight:500;line-height:1.2}
+.body p{margin:0 0 1em;max-width:34em;color:var(--muted)}
+nav{display:flex;flex-wrap:wrap;gap:10px 14px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--amber);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500}
+nav a:hover{background:var(--amber);color:var(--bg)}
+nav a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+footer{background:var(--bench);color:var(--muted);font-size:14px;padding:18px clamp(16px,3vw,32px)}
+footer div{max-width:1240px;margin:0 auto}
+@media(max-width:760px){.words{grid-template-columns:minmax(0,1fr);align-items:start}}
+</style>
+</head>
+<body>
+<main>
+  <figure>
+    <picture>
+      <source srcset="frankencell-it-grows.webp" type="image/webp">
+      <img src="frankencell-it-grows.png" width="2400" height="1350"
+           alt="Cartoon: a stitched-together, patchwork blob with mismatched eyes, wired to a lab machine, labeled 'IT GROWS! v0 FrankenBlob, day one'.">
+    </picture>
+  </figure>
+  <section class="words">
+    <div>
+      <h1>FrankenCell</h1>
+      <p class="lede">Building a cell from scratch.</p>
+    </div>
+    <div class="body">
+      <p>A project by Joseph Brisendine, working with Claude, on how ordinary molecules come together into something that grows and divides. The first story is coming soon.</p>
+      <nav>
+        <a href="https://josephbrisendine.com">Joseph Brisendine</a>
+        <a href="https://writing.josephbrisendine.com">Talking Matter on Substack</a>
+      </nav>
+    </div>
+  </section>
+</main>
+<footer><div>© 2026 Joseph Brisendine</div></footer>
+</body>
+</html>
