@@ -10,4 +10,4 @@ Holding page until the first FrankenCell post. Plain static files, no build step
 - source/make_assets.py: remakes the images from the cartoon PNG
 
 Planned hosting: GitHub Pages, new public repo JosephBrisendine/frankencell (same setup as josephbrisendine.com,
-which is GitHub Pages from JosephBrisendine/josephbrisendine.github.io). Nothing is live until Joe says yes.
+which is GitHub Pages from JosephBrisendine/josephbrisendine.github.io). Live since 22 Dec 2026. Author name: Joseph Murphy Brisendine (his ask, 22 Dec).
